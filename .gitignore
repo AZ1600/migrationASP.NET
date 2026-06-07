@@ -1,0 +1,20 @@
+# AWS / credentials
+.aws/
+*.pem
+*.pfx
+
+# ASP.NET / build
+bin/
+obj/
+
+# IDE
+.vs/
+*.user
+*.suo
+
+# logs / runtime output
+runs/
+
+# environment secrets
+appsettings.Development.json
+.env
